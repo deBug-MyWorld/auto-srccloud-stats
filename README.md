@@ -1,14 +1,3 @@
----
-AIGC:
-  ContentProducer: '001191110102MAD55U9H0F10002'
-  ContentPropagator: '001191110102MAD55U9H0F10002'
-  Label: '1'
-  ProduceID: '185cd6fa-99ec-4e1e-84ec-8688596f46b3'
-  PropagateID: '185cd6fa-99ec-4e1e-84ec-8688596f46b3'
-  ReservedCode1: 'af73a0c7-e20e-4555-b207-b8edc43fce8c'
-  ReservedCode2: 'af73a0c7-e20e-4555-b207-b8edc43fce8c'
----
-
 # 研发云平台数据通报工具 (auto-srccloud-stats)
 
 将研发云平台的活跃天数未达标和大模型使用未达标两个分析流程，整合为一个带图形界面的桌面工具。支持文件上传、参数配置、报表导出和可视化数据分析。
@@ -166,5 +155,3 @@ pyinstaller>=5.0
 ## 版本
 
 - v1.0 — 初始版本，包含活跃天数未达标、大模型使用未达标、可视化数据分析三个功能模块
-
-> AI生成
