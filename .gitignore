@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+dist-info/
+*.egg
+
+# 虚拟环境
+.venv/
+venv/
+env/
+
+# PyInstaller
+build/
+dist/
+*.spec.bak
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 运行时生成
+config.json
+output/*.xlsx
+
+# 临时文件
+.temp/
+*.tmp
+*.bak
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# 上传数据（b/c/d表是用户数据，不应入库）
+data/a.xlsx
+data/b.xlsx
+data/c.xlsx
+data/d.xlsx
